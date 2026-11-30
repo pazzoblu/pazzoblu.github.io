@@ -1,0 +1,12 @@
+{
+  "versione": "0.2.0-bozza",
+  "data": "2026-12-01",
+  "note": "Importazione da Excel di anagrafiche, unità, millesimi, piano dei conti e spese.",
+  "file": {
+    "windows-amd64": {
+      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.2.0-bozza/LeanCondominio-Setup-0.2.0-bozza.exe",
+      "sha256": "8c8aeb511f0b8d454e3a8b9f1a49eb2f4dd393d29df198bd9714eee38cb25243",
+      "dimensione": 6933721
+    }
+  }
+}
