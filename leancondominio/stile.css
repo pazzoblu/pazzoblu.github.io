@@ -258,3 +258,11 @@ footer a { color: var(--tenue); }
 .cookie-pulsanti { display: flex; gap: .6rem; justify-content: flex-end; flex-wrap: wrap; }
 .cookie-pulsanti button { font: inherit; font-weight: 600; cursor: pointer; border-radius: 12px; padding: .55rem 1.1rem;
   border: 2px solid var(--bordo); background: transparent; color: var(--testo); }
+
+/* Altro prodotto dello stesso autore */
+.scheda-prodotto { display: grid; grid-template-columns: auto 1fr auto; gap: 1rem 1.5rem; align-items: center; background: var(--sup); border: 1px solid var(--bordo); border-radius: var(--raggio); box-shadow: var(--ombra); padding: 1.4rem 1.6rem; }
+.scheda-prodotto .logo-prodotto { width: 64px; height: 64px; }
+.scheda-prodotto h2 { margin: .1rem 0 .3rem; font-size: 1.4rem; }
+.scheda-prodotto p { margin: 0; color: var(--tenue); }
+.etichetta-altro { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--tenue); }
+@media (max-width: 760px) { .scheda-prodotto { grid-template-columns: 1fr; } }
