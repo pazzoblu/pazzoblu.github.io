@@ -27,6 +27,18 @@
   .eroe .schermata-eroe img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid rgba(255, 255, 255, .35); box-shadow: 0 20px 40px rgba(0, 0, 0, .3); }
   .eroe .schermata-eroe span { display: block; color: #e3edf8; font-size: .85rem; margin-top: .5rem; text-align: center; }
   .eroe .beneficio { font-weight: 600; color: #fff; }
+  .visivamente-nascosto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .galleria { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.4rem; margin: 0; padding: 0; list-style: none; }
+  .galleria figure { margin: 0; }
+  .galleria a { display: block; }
+  .galleria img, .riscaldamento img { width: 100%; height: auto; display: block; border-radius: var(--raggio); border: 1px solid var(--bordo); box-shadow: var(--ombra); }
+  .galleria figcaption, .riscaldamento figcaption { color: var(--tenue); font-size: .9rem; margin-top: .5rem; }
+  .galleria figcaption strong { color: var(--testo); display: block; }
+  .riscaldamento .contenitore > div { display: grid; grid-template-columns: 1fr 1.1fr; gap: 2.5rem; align-items: center; }
+  .riscaldamento figure { margin: 0; }
+  .riscaldamento ul { padding-left: 1.2rem; }
+  .riscaldamento li { margin-bottom: .5rem; }
+  @media (max-width: 860px) { .riscaldamento .contenitore > div { grid-template-columns: 1fr; } }
   .confronto th[scope="row"] { font-weight: 600; }
   .confronto td:last-child { font-weight: 600; }
   .confronto th, .confronto td { vertical-align: top; }
@@ -58,13 +70,14 @@
     <div class="contenitore">
       <div>
         <span class="etichetta-demo">Versione in bozza 0.4.0</span>
-        <h1>Il condominio in ordine, <span>senza fogli di calcolo.</span></h1>
-        <p class="beneficio">Fatture dei fornitori e letture dei contatori entrano da sole, senza ricopiare niente: riparti, rate e consuntivo sono pronti quando ti servono.</p>
+        <h1>Le fatture e le letture dei contatori <span>entrano da sole.</span></h1>
+        <p class="beneficio">Il gestionale per amministratori di condominio che evita di ricopiare i dati: riparti, rate e consuntivo sono pronti quando ti servono, senza fogli di calcolo.</p>
         <p>LeanCondominio è il gestionale per chi amministra condomini: millesimi, preventivo, rate, versamenti, spese e consuntivo. Divide da solo riscaldamento e acqua calda secondo i contatori e <strong>importa i dati dal programma che usi oggi</strong>.</p>
         <div class="azioni">
           <a class="pulsante" href="registrati.html">Prova gratis 30 giorni</a>
           <a class="pulsante secondario" href="#scarica">Scarica per Windows</a>
           <a class="pulsante secondario" href="#tempo">Dove risparmi tempo</a>
+          <a class="pulsante secondario" href="#riscaldamento">Riscaldamento UNI 10200</a>
         </div>
       </div>
       <a class="schermata-eroe" href="schermata.png">
@@ -73,6 +86,20 @@
       </a>
     </div>
   </div>
+
+  <section aria-labelledby="t-galleria">
+    <div class="contenitore">
+      <h2 id="t-galleria" class="visivamente-nascosto">Il programma</h2>
+      <ul class="galleria">
+        <li><figure><a href="schermata-rate.png"><img src="schermata-rate.png" alt="La pagina Rate: quattro rate trimestrali con scadenza, percentuale, totale da incassare e avvisi di pagamento" width="1280" height="800" loading="lazy"></a>
+          <figcaption><strong>Rate e avvisi di pagamento</strong>Il piano rate con i totali da incassare e gli avvisi pronti con IBAN e causale.</figcaption></figure></li>
+        <li><figure><a href="schermata-consuntivo.png"><img src="schermata-consuntivo.png" alt="La pagina Consuntivo: previsto, speso, cassa a fine esercizio e spese per voce confrontate con il preventivo" width="1280" height="800" loading="lazy"></a>
+          <figcaption><strong>Consuntivo</strong>Previsto, speso e cassa, voce per voce, con i conguagli di ogni unità.</figcaption></figure></li>
+        <li><figure><a href="schermata-riscaldamento.png"><img src="schermata-riscaldamento.png" alt="Il riparto del riscaldamento centralizzato: spesa, quota fissa per millesimi, quota a consumo e totale per unità" width="1024" height="560" loading="lazy"></a>
+          <figcaption><strong>Riscaldamento a consumo</strong>Quota fissa e quota a consumo per ogni unità, dalle letture dei ripartitori.</figcaption></figure></li>
+      </ul>
+    </div>
+  </section>
 
   <section aria-labelledby="t-bozza">
     <div class="contenitore">
@@ -134,6 +161,27 @@
       <div class="azioni-sezione">
         <a class="pulsante" href="registrati.html">Prova gratis 30 giorni</a>
         <a class="pulsante secondario" href="#scarica">Scarica per Windows</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="riscaldamento" class="riscaldamento" aria-labelledby="t-riscaldamento">
+    <div class="contenitore">
+      <div>
+        <div>
+          <h2 id="t-riscaldamento">Riscaldamento e acqua calda secondo la UNI 10200</h2>
+          <p class="sotto">Il riparto più delicato dell'anno, fatto dal programma con le letture vere.</p>
+          <ul>
+            <li><strong>Quota fissa e quota a consumo</strong>: la parte dei consumi involontari si divide con la tabella millesimale e la percentuale indicate dal tecnico nel progetto di ripartizione; il resto in base alle letture.</li>
+            <li><strong>Ripartitori e contatori di calore</strong> per il riscaldamento, contatori in m³ per l'acqua calda, ognuno con la sua unità di misura.</li>
+            <li><strong>Letture dal file della ditta</strong>: l'Excel o il CSV della ditta di contabilizzazione si carica così com'è, con anteprima prima di salvare.</li>
+            <li><strong>Nessun foglio a parte</strong>: le stesse quote entrano nel preventivo, nel consuntivo e nelle stampe per ogni unità.</li>
+          </ul>
+        </div>
+        <figure>
+          <a href="schermata-riscaldamento.png"><img src="schermata-riscaldamento.png" alt="Il riparto del riscaldamento centralizzato: spesa, quota fissa per millesimi, quota a consumo e totale per unità" width="1024" height="560" loading="lazy"></a>
+          <figcaption>Riscaldamento centralizzato di un condominio di esempio: quota fissa del 30% per millesimi, il resto a consumo.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
