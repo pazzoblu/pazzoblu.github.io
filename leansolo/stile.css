@@ -266,3 +266,19 @@ footer a { color: var(--tenue); }
 .cookie-pulsanti { display: flex; gap: .6rem; justify-content: flex-end; flex-wrap: wrap; }
 .cookie-pulsanti button { font: inherit; font-weight: 600; cursor: pointer; border-radius: 12px; padding: .55rem 1.1rem;
   border: 2px solid var(--bordo); background: transparent; color: var(--testo); }
+
+/* Schermate, "Perfetto per" e inviti alla prova */
+.eroe .anteprima { margin: 0; justify-self: center; width: 100%; max-width: 560px; border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 0 24px 60px rgba(0, 0, 0, .35); }
+.anteprima .cornice { display: flex; gap: 6px; padding: 9px 12px; background: #e9ede6; }
+.anteprima .cornice span { width: 10px; height: 10px; border-radius: 50%; background: #c7cec3; }
+.anteprima img, .galleria img { display: block; width: 100%; height: auto; }
+.galleria { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.4rem; }
+.galleria figure { margin: 0; }
+.galleria img { border: 1px solid var(--bordo); border-radius: 12px; box-shadow: var(--ombra); }
+.galleria figcaption { margin-top: .7rem; color: var(--tenue); font-size: .95rem; }
+.adatto li strong { display: block; font-size: 1.1rem; margin-bottom: .3rem; }
+.invito { margin: 2.2rem auto 0; max-width: 46rem; text-align: center; padding: 1.6rem 1.4rem; border-radius: var(--raggio); background: var(--prim-chiaro); border: 1px solid var(--bordo); }
+.invito p { margin: 0 0 1rem; font-size: 1.15rem; font-weight: 600; }
+.invito .azioni { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; }
+.invito .pulsante.secondario { background: transparent; color: var(--prim); border-color: var(--prim); }
+@media (min-width: 761px) { .eroe .contenitore:has(.anteprima) { grid-template-columns: 1fr 1.15fr; gap: 2.5rem; } .eroe .anteprima { max-width: 640px; } }
