@@ -1,12 +1,12 @@
 {
-  "versione": "0.5.1-bozza",
+  "versione": "0.5.2-bozza",
   "data": "2026-12-05",
-  "note": "Importazione dell'estratto conto della banca (Excel, CSV o CBI), con controllo prima di salvare.",
+  "note": "Estratto conto CBI: letta anche la causale del bonifico per riconoscere l'unità.",
   "file": {
     "windows-amd64": {
-      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.1-bozza/LeanCondominio-Setup-0.5.1-bozza.exe",
-      "sha256": "86f2a6d2a7214bdadb3492a277d9c259fd856972eeaf8b02575c922405df07bf",
-      "dimensione": 7120545
+      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.2-bozza/LeanCondominio-Setup-0.5.2-bozza.exe",
+      "sha256": "043647350ec9358c1b2801884ba18795a77549d346e99da619848a3e960b83aa",
+      "dimensione": 7123643
     }
   }
 }
