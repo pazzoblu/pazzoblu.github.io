@@ -1,12 +1,12 @@
 {
-  "versione": "0.4.1-bozza",
-  "data": "2026-12-04",
-  "note": "Passaggio di consegne Zucchetti: con il condominio già presente puoi sostituirlo, aggiungerne un altro o fermarti.",
+  "versione": "0.5.0-bozza",
+  "data": "2026-12-05",
+  "note": "Palazzine e pertinenze, contratti d'affitto, anagrafe condominiale, piano dei conti e contabilità con giornale, mastrini e bilancio.",
   "file": {
     "windows-amd64": {
-      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.4.1-bozza/LeanCondominio-Setup-0.4.1-bozza.exe",
-      "sha256": "f2df9b70891d2224ba4c42e6f0b63865406286521a873393df7762e78223b9b9",
-      "dimensione": 7034592
+      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.0-bozza/LeanCondominio-Setup-0.5.0-bozza.exe",
+      "sha256": "8b56c6a9c334315c0d0d0862b494f50e9a50a22a85ca7119773966b6079f2431",
+      "dimensione": 7094074
     }
   }
 }
