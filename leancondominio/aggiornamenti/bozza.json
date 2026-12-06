@@ -1,12 +1,12 @@
 {
-  "versione": "0.5.2-bozza",
-  "data": "2026-12-05",
-  "note": "Estratto conto CBI: letta anche la causale del bonifico per riconoscere l'unità.",
+  "versione": "0.5.3-bozza",
+  "data": "2026-12-07",
+  "note": "Importazione di un condominio completo da file CSV, con anteprima e aggiornamento dei dati già presenti.",
   "file": {
     "windows-amd64": {
-      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.2-bozza/LeanCondominio-Setup-0.5.2-bozza.exe",
-      "sha256": "043647350ec9358c1b2801884ba18795a77549d346e99da619848a3e960b83aa",
-      "dimensione": 7123643
+      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.3-bozza/LeanCondominio-Setup-0.5.3-bozza.exe",
+      "sha256": "0b33fa84f88a20aa6a1515ea4486bb9c10cbd6549889713017a7edc995c406c7",
+      "dimensione": 7182185
     }
   }
 }
