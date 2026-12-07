@@ -1,12 +1,12 @@
 {
-  "versione": "0.5.5-bozza",
+  "versione": "0.5.6-bozza",
   "data": "2026-12-07",
-  "note": "Nuovo menu del condominio diviso in gruppi; caricamento documenti e importazione sotto Impostazioni.",
+  "note": "Situazione e partitario dei fornitori dell'esercizio.",
   "file": {
     "windows-amd64": {
-      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.5-bozza/LeanCondominio-Setup-0.5.5-bozza.exe",
-      "sha256": "46333a5ca110cfeeb20c86293cfbac46ac99ff6ff242207d71e44f6133abf012",
-      "dimensione": 7191161
+      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.6-bozza/LeanCondominio-Setup-0.5.6-bozza.exe",
+      "sha256": "410578cfcccdb87d2584f9dea778eac2f214f895e10b60fb0de61f50045cd614",
+      "dimensione": 7195530
     }
   }
 }
