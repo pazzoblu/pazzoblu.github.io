@@ -1,12 +1,12 @@
 {
-  "versione": "0.5.4-bozza",
+  "versione": "0.5.5-bozza",
   "data": "2026-12-07",
-  "note": "Importazione: tabelle, conti e voci che non ci sono li scegli tu; totali dei millesimi per palazzina.",
+  "note": "Nuovo menu del condominio diviso in gruppi; caricamento documenti e importazione sotto Impostazioni.",
   "file": {
     "windows-amd64": {
-      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.4-bozza/LeanCondominio-Setup-0.5.4-bozza.exe",
-      "sha256": "558a334bc6d60b2ce1b7fbc5be80531fddecfe897f138b90c2426e3dae8680d0",
-      "dimensione": 7186432
+      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.5-bozza/LeanCondominio-Setup-0.5.5-bozza.exe",
+      "sha256": "46333a5ca110cfeeb20c86293cfbac46ac99ff6ff242207d71e44f6133abf012",
+      "dimensione": 7191161
     }
   }
 }
