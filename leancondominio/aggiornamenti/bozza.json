@@ -1,12 +1,12 @@
 {
-  "versione": "0.5.6-bozza",
+  "versione": "0.5.7-bozza",
   "data": "2026-12-07",
-  "note": "Situazione e partitario dei fornitori dell'esercizio.",
+  "note": "Ritenute d'acconto con scadenze e versamento F24.",
   "file": {
     "windows-amd64": {
-      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.6-bozza/LeanCondominio-Setup-0.5.6-bozza.exe",
-      "sha256": "410578cfcccdb87d2584f9dea778eac2f214f895e10b60fb0de61f50045cd614",
-      "dimensione": 7195530
+      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.7-bozza/LeanCondominio-Setup-0.5.7-bozza.exe",
+      "sha256": "3b8e1bd15c0576ffe35f7b5aab4bc617fee5dddd68f841a6574bfcb72d9b62cc",
+      "dimensione": 7194991
     }
   }
 }
