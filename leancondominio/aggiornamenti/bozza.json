@@ -1,12 +1,12 @@
 {
-  "versione": "0.5.7-bozza",
+  "versione": "0.5.8-bozza",
   "data": "2026-12-07",
-  "note": "Ritenute d'acconto con scadenze e versamento F24.",
+  "note": "Ribaltamento del preventivo dall'esercizio precedente e riproposizione dei costi del riscaldamento.",
   "file": {
     "windows-amd64": {
-      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.7-bozza/LeanCondominio-Setup-0.5.7-bozza.exe",
-      "sha256": "3b8e1bd15c0576ffe35f7b5aab4bc617fee5dddd68f841a6574bfcb72d9b62cc",
-      "dimensione": 7194991
+      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leancondominio-0.5.8-bozza/LeanCondominio-Setup-0.5.8-bozza.exe",
+      "sha256": "ef5b3fb5b693d6b917cae90d006534f870d90966c26cee46ea117d757b43058a",
+      "dimensione": 7204723
     }
   }
 }
