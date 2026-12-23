@@ -1,17 +1,17 @@
 {
-  "versione": "1.0.0",
-  "data": "2026-11-27",
-  "note": "LeanSolo 1.0.0: prima versione definitiva. I dati restano anche se disinstalli.",
+  "versione": "1.1.0",
+  "data": "2026-12-23",
+  "note": "Grafica nuova, più compatta, con i colori di sempre. Per le scritte grandi: Impostazioni, Aspetto, Testo più grande.",
   "file": {
     "darwin": {
-      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leansolo-1.0.0/LeanSolo-1.0.0-mac.zip",
-      "sha256": "1141f4b9fc3ceea31c49ab5de79d2300a221b63defca385b9e8ab3422d543979",
-      "dimensione": 29853334
+      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leansolo-1.1.0/LeanSolo-1.1.0-mac.zip",
+      "sha256": "66a7ef8ba01493ea2e67d86015ca66d1e36096ab9e3beb9399677bdfeea2b0fa",
+      "dimensione": 29853730
     },
     "windows-amd64": {
-      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leansolo-1.0.0/LeanSolo-Setup-1.0.0.exe",
-      "sha256": "cf5696124c2b7a5d9958f21387cd250c0594954b23c6dd2b5ccfb28770ccddf0",
-      "dimensione": 10409512
+      "url": "https://github.com/pazzoblu/pazzoblu.github.io/releases/download/leansolo-1.1.0/LeanSolo-Setup-1.1.0.exe",
+      "sha256": "e2eb85a5e66c8e0ef5918f1532d994c79eba041971f90582ef599917e2c6cd36",
+      "dimensione": 10415813
     }
   }
 }
